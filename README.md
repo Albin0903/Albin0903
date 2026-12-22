@@ -10,6 +10,10 @@
 ⚡ I make large language models run fast on an NVIDIA RTX Spark laptop, under Windows on ARM  
 🔧 Building [RTX Spark Forge](https://github.com/Albin0903/rtx-spark-forge-v2): one engine build, three models, up to 16 agents at once
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/albin-martin-3252222a1/">linkedin.com/in/albin-martin</a>
+</p>
+
 <br>
 
 ---
